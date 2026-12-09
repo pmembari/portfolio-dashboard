@@ -26,5 +26,6 @@
         "Studio"
       ]
     }
-  ]
+  ],
+  "keep_vars": true
 }
